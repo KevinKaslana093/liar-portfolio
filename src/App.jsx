@@ -57,7 +57,7 @@ function About() {
     <div className="section-label reveal"><span>01</span><span>ABOUT / 关于 LIAR</span></div>
     <div className="about-layout">
       <div className="about-copy reveal">
-        <p className="display-serif">不是程序员。<br/>先做一个<span>制作人</span>。</p>
+        <p className="display-serif">不是程序员<br/>是<span>制作人</span></p>
         <p className="about-body">18 岁，华南理工大学 2026 级学生。我不会把自己包装成已经成熟的专家；我更愿意证明，我能发现一个值得做的点子，确定它的方向，并借助 AI 把它推进到别人真正可以体验。</p>
         <div className="identity-list">
           <div><small>现在</small><strong>AI 创作者 / 准大一</strong></div>
@@ -67,8 +67,12 @@ function About() {
       </div>
       <div className="portrait reveal">
         <img src={asset('afterzero-art.png')} alt="零点之后项目世界视觉"/>
+        <div className="avatar-card">
+          <img src={asset('liar-avatar.jpg')} alt="LIAR 的微信头像"/>
+          <span><small>LIAR / REAL ID</small><strong>18 · GUANGZHOU</strong></span>
+        </div>
         <div className="portrait-mark"><span>L</span><span>I</span><span>A</span><span>R</span></div>
-        <p>NO FALSE PORTRAIT.<br/>MY WORK IS THE PORTRAIT.</p>
+        <p>THE FACE BEHIND THE WORK.<br/>THE WORK BEHIND THE NAME.</p>
       </div>
     </div>
   </div></section>
@@ -125,6 +129,7 @@ function Contact({ toast }) {
     <p className="section-label"><span>05</span><span>CONTACT / SELECTED COLLABORATION</span></p>
     <h2>有个点子？<br/><em>说来听听。</em></h2>
     <p className="contact-lead">适合产品概念页、个人作品集、创意互动网站、浏览器小游戏，以及轻量小程序方向的共同探索。</p>
+    <div className="contact-owner"><img src={asset('liar-avatar.jpg')} alt="LIAR 的微信头像"/><span><small>WECHAT AVATAR / 本人</small><strong>LIAR</strong></span></div>
     <div className="contact-actions">
       <button onClick={()=>copy('微信号','Evenotto4545')}><small>WECHAT / 点击复制</small><strong>Evenotto4545</strong><Arrow diagonal/></button>
       <button onClick={()=>copy('QQ号','3422870665')}><small>QQ / 点击复制</small><strong>3422870665</strong><Arrow diagonal/></button>
