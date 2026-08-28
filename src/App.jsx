@@ -34,8 +34,8 @@ function Hero() {
     return ()=>window.removeEventListener('pointermove', move)
   },[])
   return <section id="top" className="hero" ref={hero}>
-    <video className="hero-video" autoPlay muted loop playsInline poster={asset('project-110.png')}>
-      <source src={asset('hero-loop.webm')} type="video/webm" />
+    <video className="hero-video" autoPlay muted loop playsInline poster={asset('liar-hero-poster.jpg')}>
+      <source src={asset('liar-hero-film-h264.mp4')} type="video/mp4" />
     </video>
     <div className="hero-shade"/><div className="hero-grid" aria-hidden="true"/>
     <div className="hero-content page-width">
@@ -146,7 +146,14 @@ function CaseDrawer({ project, onClose }) {
   return <div className="case-wrap" role="dialog" aria-modal="true" aria-label={`${project.title}案例研究`}>
     <button className="case-backdrop" onClick={onClose} aria-label="关闭案例"/>
     <aside className="case-drawer" style={{'--accent':project.accent}}>
-      <div className="case-media"><img src={asset(project.detailImage||project.image)} alt=""/><a href={project.live} target="_blank" rel="noreferrer">立即体验 <Arrow diagonal/></a></div>
+      <div className="case-media">
+        {project.video
+          ? <video src={asset(project.video)} poster={asset(project.image)} controls autoPlay muted loop playsInline/>
+          : project.gallery
+            ? <div className="case-gallery">{project.gallery.map((image,index)=><img src={asset(image)} alt={`${project.title} 画面 ${index+1}`} key={image}/>)}</div>
+            : <img src={asset(project.detailImage||project.image)} alt=""/>}
+        {project.live&&<a href={project.live} target="_blank" rel="noreferrer">立即体验 <Arrow diagonal/></a>}
+      </div>
       <div className="case-story"><button className="case-close" onClick={onClose}>关闭 ×</button><p>{project.category} / CASE {project.no}</p><h2>{project.title}</h2><p className="case-summary">{project.summary}</p>
         <div className="case-facts">{project.facts.map(([k,v])=><div key={k}><small>{k}</small><strong>{v}</strong></div>)}</div>
         <div className="case-tabs">{project.case.map(([title],index)=><button className={tab===index?'active':''} onClick={()=>setTab(index)} key={title}>{String(index+1).padStart(2,'0')} {title}</button>)}</div>
