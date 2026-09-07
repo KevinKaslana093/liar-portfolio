@@ -55,8 +55,8 @@ export const projects = [
 export const featured = projects.slice(0, 3)
 
 export const strengths = [
-  {no:'01',title:'把方向定清楚',en:'DIRECTION',text:'先决定作品为什么存在、用户应该感受到什么，再让 AI 参与实现。'},
-  {no:'02',title:'把点子做出来',en:'PROTOTYPING',text:'从游戏、互动网站到学习工具，让模糊想法尽快变成别人可以点击和游玩的版本。'},
-  {no:'03',title:'判断什么该留下',en:'VISUAL AUDIT',text:'从审美、逻辑、角色语气和使用感受审查 AI 结果，不把“生成成功”当作作品完成。'},
-  {no:'04',title:'让反馈改变作品',en:'PUBLIC ITERATION',text:'主动发布、邀请试玩、接受锐评，并把真实问题排进下一轮修改。'}
+  {no:'01',title:'最近在玩什么？',en:'GAME',text:'平常最稳定的爱好就是打游戏。除了好不好玩，我也会忍不住研究它的玩法和反馈。'},
+  {no:'02',title:'要不要打羽毛球？',en:'BADMINTON',text:'不是专业选手，也不是每天都打，但偶尔约一场很合适。'},
+  {no:'03',title:'AI 能做什么？',en:'AI',text:'我有时候会用 AI 做网站、小游戏、图片和视频。不会把它说得很神秘，能做出来最好。'},
+  {no:'04',title:'一起折腾个点子？',en:'MAKE SOMETHING',text:'如果你也突然想到一个奇怪项目，我们可以先试着把第一版做出来。'}
 ]

@@ -1,3 +1,6 @@
 node_modules/
 .vite/
 *.log
+work/
+public/assets/liar-hero-film.mp4
+docs/assets/liar-hero-film.mp4
